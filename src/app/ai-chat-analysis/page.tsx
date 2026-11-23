@@ -146,6 +146,11 @@ export default function AiChatAnalysisPage() {
           コンソールからのポチポチ作業ではなく、変更履歴を追いながら構成を管理できる安心感と再現性の高さを実感しました。
           また、Bedrock（Claude）を使ったAIチャット機能の実装を通じて、LLMをシステムに組み込む際の設計の難しさや面白さにも触れることができました。
         </div>
+        <div className="career-paragraph">
+          また、最近のAWSサービスを使えばもっと簡単に作れることにも気づきました。
+          例えば、自作したRAG部分はAmazon Bedrock Knowledge Basesでマネージドに置き換えられそうです。
+          「何を自作し、何をサービスに任せるか」を見極める大切さを学びました。
+        </div>
       </section>
 
       <section id="closing" className="page-section">
