@@ -4,15 +4,12 @@ import { useEffect } from "react";
 import { useToc } from "../context/TocContext";
 import styles from "./HomePage.module.scss";
 import ProductCard from "./components/ProductCard";
-import { asset } from "@/lib/asset";
 
 const headings = [
-  { id: "introduction", title: "自己紹介" },
   { id: "career", title: "職務経歴" },
   { id: "skills", title: "スキルセット" },
   { id: "products", title: "自主開発プロダクト" },
   { id: "certifications", title: "資格・語学" },
-  { id: "vision", title: "目指すエンジニア像" },
   { id: "closing", title: "おわりに" },
 ];
 
@@ -25,43 +22,6 @@ export default function HomePage() {
 
   return (
     <div className="page-container">
-      <div className="page-section" id="introduction">
-        <div className="section-title">自己紹介</div>
-        <div className={styles.profileContainer}>
-          <div className={styles.photoWrapper}>
-            <img
-              src={asset("/logo-grad.png")}
-              className={styles.profileImage}
-            />
-          </div>
-          <ul className={styles.profileText}>
-            <li>
-              <strong>名前：</strong>jyoloyG
-            </li>
-            <li>
-              <strong>学歴：</strong>大学院卒（国立大学大学院 情報系修了）
-            </li>
-            <li>
-              <strong>経験：</strong>
-              事業会社・SIerの両方でITエンジニアを経験
-            </li>
-            <li>
-              <strong>趣味：</strong>旅行、野球観戦、ドラマ鑑賞
-            </li>
-            <li>
-              <strong>GitHub：</strong>
-              <a
-                href="https://github.com/jyoloyG4465"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                https://github.com/jyoloyG4465
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-
       <div className="page-section" id="career">
         <div className="section-title">職務経歴</div>
 
@@ -188,17 +148,6 @@ export default function HomePage() {
             url="/ai-chat-analysis"
           />
         </div>
-      </div>
-
-      <div className="page-section" id="vision">
-        <div className="section-title">目指すエンジニア像</div>
-        <p className={styles.paragraph}>
-          開発だけに閉じず、
-          <strong>
-            企画・改善・運用まで一貫して関わりながら、プロダクト成長に責任を持てるエンジニア
-          </strong>
-          を目指しています。技術・業務・ユーザー視点を併せ持ち、継続的な改善を通じて価値を届けていきたいです。
-        </p>
       </div>
 
       <div className="page-section" id="closing">
