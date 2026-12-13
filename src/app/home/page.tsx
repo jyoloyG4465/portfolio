@@ -107,8 +107,8 @@ export default function HomePage() {
       <div className="page-section" id="certifications">
         <div className="section-title">資格・語学</div>
         <ul className={styles.certificationList}>
-          <li>基本情報技術者試験</li>
-          <li>応用情報技術者試験</li>
+          <li>基本情報技術者</li>
+          <li>応用情報技術者</li>
           <li>情報処理安全確保支援士</li>
           <li>AWS Certified Cloud Practitioner</li>
           <li>AWS Certified AI Practitioner</li>
