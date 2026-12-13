@@ -97,7 +97,7 @@ export default function HomePage() {
             </tr>
             <tr>
               <td>AIツール</td>
-              <td>Claude Code, Gemini CLI, GPT-4</td>
+              <td>Claude Code</td>
             </tr>
           </tbody>
         </table>
