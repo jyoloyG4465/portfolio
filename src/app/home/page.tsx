@@ -45,13 +45,13 @@ export default function HomePage() {
           <li>
             クライアント企業が提供する
             <strong>
-              BtoB向けデータ分析プラットフォーム製品のエンハンス開発
+              エンタープライズ向けデータ分析ソフトウェアのエンハンス開発・保守
             </strong>
             を担当し、40件以上の機能開発・改善、250件以上の不具合修正を実施
           </li>
           <li>
-            TypeScript/Angular・Python/Django
-            を用いた要件整理・設計・実装・テスト・コードレビューを一貫して担当
+            主にTypeScript/Angular・Python/Django
+            を使用し、要件整理・設計・実装・テスト・コードレビューを一貫して担当
           </li>
           <li>
             AIエージェント機能改善、MCP関連機能、認証・認可機能、外部DB連携APIなど技術的難易度の高い機能の開発に従事

@@ -5,7 +5,7 @@ export default function AbountMe() {
   return (
     <aside className={styles.sidebar}>
       <img src={asset("/logo-grad.png")} className={styles.image} />
-      <div className={styles.name}>jyoloyG</div>
+      <div className={styles.name}>Yamada Riki</div>
       <div className={styles.bio}>
         <div className={styles.section}>
           <div className={styles.heading}>
