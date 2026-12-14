@@ -16,18 +16,12 @@ img, video {
   height: auto;
 }
 
+// ライト/ダークモードで配色を切り替えない（ブラウザ設定によって見た目が変わるのを防ぐ）
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #eaedf2;
-    --foreground: #ededed;
-    --text: #000000;
-    --default-font-size: 18px;
-  }
+  color-scheme: light;
+  --background: #eaedf2;
+  --text: #000000;
+  --default-font-size: 18px;
 }
 
 body {
