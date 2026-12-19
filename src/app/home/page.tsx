@@ -47,7 +47,7 @@ export default function HomePage() {
             <strong>
               エンタープライズ向けデータ活用ソフトウェアのエンハンス開発・保守
             </strong>
-            を担当し、40件以上の機能開発・改善、250件以上の不具合修正を実施
+            を担当し、50件以上の機能開発・改善、300件以上の不具合修正を実施
           </li>
           <li>
             主にTypeScript/Angular・Python/Django
