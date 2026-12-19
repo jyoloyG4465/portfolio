@@ -32,7 +32,7 @@ export default function HistoryViewToolsPage() {
       <section id="overview" className="page-section">
         <div className="section-title">概要</div>
         <div className="career-paragraph">
-          このツールは、YouTube閲覧履歴をもとに視聴傾向をグラフで可視化するアプリケーションです。履歴データを一度取り込めば、
+          このツールは、YouTube視聴履歴をもとに視聴傾向をグラフで可視化するアプリケーションです。履歴データを一度取り込めば、
           棒グラフや線グラフなどの形式で視聴パターンを分析できます。
         </div>
         <div className="career-paragraph">

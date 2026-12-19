@@ -36,7 +36,7 @@ export default function HomePage() {
             </strong>
             として上流工程に従事
           </li>
-          <li>要件整理・ベンダーコントロール・勉強会の運営など対応</li>
+          <li>要件整理・ベンダーコントロール・勉強会の運営などを担当</li>
           <li>VBAによる業務アプリ開発、ヘルプデスク業務も担当</li>
         </ul>
 
@@ -52,8 +52,7 @@ export default function HomePage() {
             を担当し、50件以上の機能開発・改善、300件以上の不具合修正を実施
           </li>
           <li>
-            主にTypeScript/Angular・Python/Django
-            を使用し、要件整理・設計・実装・テスト・コードレビューを一貫して担当
+            主にTypeScript/Angular・Python/Djangoを使用し、要件整理・設計・実装・テスト・コードレビューを一貫して担当
           </li>
           <li>
             AIエージェント機能改善、MCP関連機能、認証・認可機能、外部サービスとのデータ連携APIなど技術的難易度の高い機能の開発に従事
@@ -76,7 +75,7 @@ export default function HomePage() {
           <tbody>
             <tr>
               <td>フロントエンド</td>
-              <td>TypeScript（Angular, Next.js）, Javascript, HTML, SCSS</td>
+              <td>TypeScript（Angular, Next.js）, JavaScript, HTML, SCSS</td>
             </tr>
             <tr>
               <td>バックエンド</td>
@@ -136,17 +135,17 @@ export default function HomePage() {
         <div className={styles.cardGrid}>
           <ProductCard
             title="視聴履歴分析"
-            description="youtubeの閲覧履歴を手動で取り込んで、グラフで可視化します"
+            description="YouTubeの視聴履歴を手動で取り込んで、グラフで可視化します"
             url="/history-view-tools"
           />
           <ProductCard
             title="日数計算"
-            description="特定日からの経過日数や期間や、指定した日付からN日後の日付を自動計算します"
+            description="特定日からの経過日数・期間や、指定日からN日後の日付を自動計算します"
             url="/date-calculation"
           />
           <ProductCard
-            title="AIチャット履歴分析"
-            description="YouTube閲覧履歴をAWSで分析し、AIチャットで質問できます"
+            title="AI視聴履歴分析"
+            description="YouTube視聴履歴をAWSで分析し、AIチャットで質問できます"
             url="/ai-chat-analysis"
           />
         </div>

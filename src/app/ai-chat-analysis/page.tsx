@@ -25,7 +25,7 @@ export default function AiChatAnalysisPage() {
 
   return (
     <div className="page-container">
-      <div className="product-title">AIチャット履歴分析</div>
+      <div className="product-title">AI視聴履歴分析</div>
       <div className="top-photo">
         <img src={asset("/ai-chat-analysis-top.png")} />
       </div>

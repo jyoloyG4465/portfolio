@@ -1,7 +1,7 @@
 import styles from "./AboutMe.module.scss";
 import { asset } from "@/lib/asset";
 
-export default function AbountMe() {
+export default function AboutMe() {
   return (
     <aside className={styles.sidebar}>
       <img src={asset("/logo-grad.png")} className={styles.image} />
@@ -25,7 +25,7 @@ export default function AbountMe() {
         <div className={styles.section}>
           <div className={styles.heading}>・資格で継続的な学習を実践</div>
           <div>
-            基本情報・応用情報をはじめとする高度情報処理資格やAWS認定11冠など、
+            情報処理安全確保支援士をはじめとする情報処理技術者資格やAWS認定11冠など、
             スキルの裏付けとなる資格も多数取得
           </div>
         </div>
