@@ -82,13 +82,13 @@ export default function HomePage() {
             </tr>
             <tr>
               <td>インフラ</td>
-              <td>Linux, Docker, AWS</td>
+              <td>Linux, Docker, Keycloak, AWS</td>
             </tr>
             <tr>
               <td>その他</td>
               <td>
-                Keycloak, VBA, Access, Git, GitHub, Swagger, Jira, Jenkins,
-                Confluence, GitHub Actions, Scrapbox, Agile
+                OpenAPI, MCP, OAuth, VBA, Access, Git, GitHub, Swagger, Jira,
+                Jenkins, Confluence, GitHub Actions, Scrapbox, Agile
               </td>
             </tr>
             <tr>
