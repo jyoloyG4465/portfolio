@@ -12,7 +12,7 @@ export default function AbountMe() {
             ・事業会社・SIerでITエンジニアを経験
           </div>
           <div>
-            事業会社では、VBAを用いたツール開発や加入者管理・基幹業務パッケージシステム導入のPLなどを経験
+            事業会社では、VBAを用いたツール開発や加入者管理・基幹業務パッケージシステムへの移行プロジェクトのPLなどを経験
           </div>
           <div>
             現在は主にTypeScript（Angular）、Python（Django）、SQLを用いたWebアプリケーション開発やコードレビューを担当

@@ -31,7 +31,7 @@ export default function HomePage() {
         <ul className={styles.list}>
           <li>
             グループ会社に出向し、
-            <strong>加入者管理・基幹業務パッケージシステム導入PJのPL</strong>
+            <strong>加入者管理・基幹業務パッケージシステムへの移行プロジェクトのPL</strong>
             として上流工程に従事
           </li>
           <li>要件整理・ベンダーコントロール・勉強会の運営など対応</li>
